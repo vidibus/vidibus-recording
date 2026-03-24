@@ -100,3 +100,7 @@ To test this gem, call `bundle install` and `bundle exec rspec spec` on your con
 ## Copyright
 
 &copy; 2011-2013 André Pankratz. See LICENSE for details.
+
+## Links
+
+[![Hypercommit](https://img.shields.io/badge/Hypercommit-DB2475)](https://hypercommit.com/vidibus-recording)
